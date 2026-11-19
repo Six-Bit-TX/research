@@ -9,19 +9,23 @@ window.PUBLICATIONS = [
     ],
     "authorsDisplay": null,
     "year": 2026,
-    "venue": "Manuscript",
-    "venueZh": "稿件",
-    "status": "Submitted to arXiv",
+    "venue": "arXiv:2610.41373",
+    "venueZh": "arXiv:2610.41373",
+    "status": "Preprint",
     "category": "manuscript",
     "summary": "",
     "summaryZh": "",
     "links": [
       {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2610.41373"
+      },
+      {
         "label": "PDF",
-        "url": "assets/QGVI.pdf"
+        "url": "https://arxiv.org/pdf/2610.41373"
       }
     ],
-    "bibtex": "@unpublished{xiong2026qgvi,\n  title = {{Queryable Gaussian View Index: Text Retrieval and Selective Camera Localization}},\n  author = {Xiong, Tianyu and Li, Rui and Yang, Jiaqi},\n  year = {2026},\n  note = {Manuscript; submitted to arXiv}\n}",
+    "bibtex": "@misc{xiong2026qgvi,\n  title = {{Queryable Gaussian View Index: Text Retrieval and Selective Camera Localization}},\n  author = {Xiong, Tianyu and Li, Rui and Yang, Jiaqi},\n  year = {2026},\n  eprint = {2610.41373},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV},\n  url = {https://arxiv.org/abs/2610.41373}\n}",
     "note": ""
   },
   {
