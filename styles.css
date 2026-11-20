@@ -24,3 +24,8 @@ html[lang="zh-CN"] .results-summary{font-size:10px}
 @media(max-width:1100px){.site-header{gap:17px}.site-header nav{gap:20px}.header-cv{padding:10px}.header-cv span{margin-left:8px}}
 @media(max-width:800px){.site-header{flex-wrap:wrap;gap:12px}.language-switch{margin-left:auto}.site-header nav{order:3;flex-basis:100%;margin-left:0;justify-content:space-between}.site-header .nav-contact{display:block}.site-header nav a{padding:6px 0}.language-switch a{padding:7px 11px}}
 @media(max-width:480px){html[lang="zh-CN"] h1{font-size:clamp(35px,10vw,48px)}html[lang="zh-CN"] h2{font-size:31px}html[lang="zh-CN"] .contact-main h2{font-size:27px}html[lang="zh-CN"] .section-kicker{font-size:9px}html[lang="zh-CN"] .scene-toolbar p{font-size:9px}html[lang="zh-CN"] .filter{font-size:11px}html[lang="zh-CN"] .paper-actions button,html[lang="zh-CN"] .paper-actions a{font-size:10px}}
+
+/* Keep education rows aligned in the hero. */
+.affiliation + .affiliation{margin-top:14px;padding-top:14px}
+.affiliation > span:nth-child(2){min-width:0}
+.affiliation .tiny-cross,.affiliation-year{flex-shrink:0}
