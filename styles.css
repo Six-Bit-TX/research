@@ -37,3 +37,20 @@ html[lang="zh-CN"] .results-summary{font-size:10px}
 .contact-email-address{font-size:1rem;overflow-wrap:anywhere}
 .contact-email:hover{color:#dbb77c}
 @media(max-width:600px){.contact-emails{grid-template-columns:1fr;gap:22px}}
+
+/* Entrepreneurial experience. */
+.venture-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.venture-card{border:1px solid var(--rule);padding:30px;min-width:0}
+.venture-card h3{font-size:1.75rem;letter-spacing:-.5px;margin-bottom:12px}
+.venture-card p{font-size:1rem;color:var(--muted)}
+.venture-card p:last-child{margin-bottom:0}
+.venture-card .venture-role{font-family:var(--mono);font-size:.875rem;margin-bottom:20px}
+.venture-card .venture-tagline{font-weight:600;color:var(--ink);margin-bottom:16px}
+@media(max-width:700px){.venture-grid{grid-template-columns:1fr}.venture-card{padding:24px}}
+
+.venture-grid{align-items:start}
+.venture-research-title{font-size:1rem;margin:26px 0 12px}
+.venture-research{list-style:none;padding:0;margin:0}
+.venture-research li{border-top:1px solid var(--rule);padding-top:12px;margin-top:12px}
+.venture-research a{display:inline-block;font-size:1rem;font-weight:600;border-bottom:1px solid var(--green);padding-bottom:2px}
+.venture-research span{display:block;margin-top:5px;font-size:.9375rem;line-height:1.6;color:var(--muted)}

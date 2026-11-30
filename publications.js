@@ -1,38 +1,5 @@
 window.PUBLICATIONS = [
   {
-    "id": "ngm-apdesc",
-    "title": "Self-supervised local descriptor learning from unpaired single scans for point cloud registration",
-    "authors": [
-      "Zhengbao Wang",
-      "Xiyu Zhang",
-      "Tianyu Xiong",
-      "Xuan Ouyang",
-      "Suning Ge",
-      "Siwen Quan",
-      "Jiaqi Yang"
-    ],
-    "authorsDisplay": null,
-    "year": 2027,
-    "venue": "Information Fusion · 138:104722",
-    "status": "Published",
-    "category": "reconstruction",
-    "summary": "Self-supervised local descriptors for point cloud registration, learned from single, unpaired scans without predefined overlapping scan pairs.",
-    "summaryZh": "从单个、未配对的点云扫描中自监督学习局部描述子，用于点云配准，无需预先提供相互重叠的扫描对。",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://doi.org/10.1016/j.inffus.2026.104722"
-      },
-      {
-        "label": "Publisher",
-        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1566253526005981"
-      }
-    ],
-    "bibtex": "@article{wang2027selfsupervised,\n  title = {{Self-supervised local descriptor learning from unpaired single scans for point cloud registration}},\n  author = {Wang, Zhengbao and Zhang, Xiyu and Xiong, Tianyu and Ouyang, Xuan and Ge, Suning and Quan, Siwen and Yang, Jiaqi},\n  journal = {Information Fusion},\n  volume = {138},\n  pages = {104722},\n  year = {2027},\n  month = feb,\n  doi = {10.1016/j.inffus.2026.104722},\n  url = {https://doi.org/10.1016/j.inffus.2026.104722}\n}",
-    "note": "Published online in 2026; assigned to the February 2027 volume.",
-    "noteZh": "2026 年在线发表，编入 2027 年 2 月卷。"
-  },
-  {
     "id": "qgvi",
     "title": "Queryable Gaussian View Index: Text Retrieval and Selective Camera Localization",
     "authors": [
@@ -187,6 +154,39 @@ window.PUBLICATIONS = [
     "bibtex": "@misc{xiong2026glosplat,\n  title = {{GloSplat: Joint Pose-Appearance Optimization for Faster and More Accurate 3D Reconstruction}},\n  author = {Xiong, Tianyu and Li, Rui and Li, Linjie and Yang, Jiaqi},\n  year = {2026},\n  doi = {10.48550/arXiv.2603.04847},\n  eprint = {2603.04847},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2603.04847}\n}",
     "note": "",
     "summaryZh": "持续保留 SfM 特征轨迹作为几何约束，联合优化位姿与外观，并提供快速重建与穷举匹配两种方案。"
+  },
+  {
+    "id": "ngm-apdesc",
+    "title": "Self-supervised local descriptor learning from unpaired single scans for point cloud registration",
+    "authors": [
+      "Zhengbao Wang",
+      "Xiyu Zhang",
+      "Tianyu Xiong",
+      "Xuan Ouyang",
+      "Suning Ge",
+      "Siwen Quan",
+      "Jiaqi Yang"
+    ],
+    "authorsDisplay": null,
+    "year": 2027,
+    "venue": "Information Fusion · 138:104722",
+    "status": "Published",
+    "category": "reconstruction",
+    "summary": "Self-supervised local descriptors for point cloud registration, learned from single, unpaired scans without predefined overlapping scan pairs.",
+    "summaryZh": "从单个、未配对的点云扫描中自监督学习局部描述子，用于点云配准，无需预先提供相互重叠的扫描对。",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.1016/j.inffus.2026.104722"
+      },
+      {
+        "label": "Publisher",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1566253526005981"
+      }
+    ],
+    "bibtex": "@article{wang2027selfsupervised,\n  title = {{Self-supervised local descriptor learning from unpaired single scans for point cloud registration}},\n  author = {Wang, Zhengbao and Zhang, Xiyu and Xiong, Tianyu and Ouyang, Xuan and Ge, Suning and Quan, Siwen and Yang, Jiaqi},\n  journal = {Information Fusion},\n  volume = {138},\n  pages = {104722},\n  year = {2027},\n  month = feb,\n  doi = {10.1016/j.inffus.2026.104722},\n  url = {https://doi.org/10.1016/j.inffus.2026.104722}\n}",
+    "note": "Published online in 2026; assigned to the February 2027 volume.",
+    "noteZh": "2026 年在线发表，编入 2027 年 2 月卷。"
   },
   {
     "id": "air-pollution",

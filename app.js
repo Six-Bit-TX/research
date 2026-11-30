@@ -46,7 +46,7 @@
     }
   }
   document.addEventListener('click', e => {
-    const open = e.target.closest('[data-open]');if(open) openPaper(open.dataset.open);
+    const open = e.target.closest('[data-open]');if(open){if(open.tagName === 'A') e.preventDefault();openPaper(open.dataset.open);}
     const cite = e.target.closest('[data-cite]');if(cite) copyCitation(cite.dataset.cite);
     const filter = e.target.closest('[data-filter]');if(filter){activeFilter=filter.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>{const active=b===filter;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});render();}
     if(e.target.closest('#clear-search')){search.value='';document.querySelector('[data-filter="all"]').click();search.focus();}
