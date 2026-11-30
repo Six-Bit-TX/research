@@ -1,5 +1,38 @@
 window.PUBLICATIONS = [
   {
+    "id": "ngm-apdesc",
+    "title": "Self-supervised local descriptor learning from unpaired single scans for point cloud registration",
+    "authors": [
+      "Zhengbao Wang",
+      "Xiyu Zhang",
+      "Tianyu Xiong",
+      "Xuan Ouyang",
+      "Suning Ge",
+      "Siwen Quan",
+      "Jiaqi Yang"
+    ],
+    "authorsDisplay": null,
+    "year": 2027,
+    "venue": "Information Fusion · 138:104722",
+    "status": "Published",
+    "category": "reconstruction",
+    "summary": "Self-supervised local descriptors for point cloud registration, learned from single, unpaired scans without predefined overlapping scan pairs.",
+    "summaryZh": "从单个、未配对的点云扫描中自监督学习局部描述子，用于点云配准，无需预先提供相互重叠的扫描对。",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.1016/j.inffus.2026.104722"
+      },
+      {
+        "label": "Publisher",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1566253526005981"
+      }
+    ],
+    "bibtex": "@article{wang2027selfsupervised,\n  title = {{Self-supervised local descriptor learning from unpaired single scans for point cloud registration}},\n  author = {Wang, Zhengbao and Zhang, Xiyu and Xiong, Tianyu and Ouyang, Xuan and Ge, Suning and Quan, Siwen and Yang, Jiaqi},\n  journal = {Information Fusion},\n  volume = {138},\n  pages = {104722},\n  year = {2027},\n  month = feb,\n  doi = {10.1016/j.inffus.2026.104722},\n  url = {https://doi.org/10.1016/j.inffus.2026.104722}\n}",
+    "note": "Published online in 2026; assigned to the February 2027 volume.",
+    "noteZh": "2026 年在线发表，编入 2027 年 2 月卷。"
+  },
+  {
     "id": "qgvi",
     "title": "Queryable Gaussian View Index: Text Retrieval and Selective Camera Localization",
     "authors": [
@@ -11,7 +44,7 @@ window.PUBLICATIONS = [
     "year": 2026,
     "venue": "arXiv:2610.41373",
     "venueZh": "arXiv:2610.41373",
-    "status": "Preprint",
+    "status": "Submitted to CVPR 2027",
     "category": "manuscript",
     "summary": "",
     "summaryZh": "",
@@ -25,7 +58,7 @@ window.PUBLICATIONS = [
         "url": "https://arxiv.org/pdf/2610.41373"
       }
     ],
-    "bibtex": "@misc{xiong2026qgvi,\n  title = {{Queryable Gaussian View Index: Text Retrieval and Selective Camera Localization}},\n  author = {Xiong, Tianyu and Li, Rui and Yang, Jiaqi},\n  year = {2026},\n  eprint = {2610.41373},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV},\n  url = {https://arxiv.org/abs/2610.41373}\n}",
+    "bibtex": "@misc{xiong2026qgvi,\n  title = {{Queryable Gaussian View Index: Text Retrieval and Selective Camera Localization}},\n  author = {Xiong, Tianyu and Li, Rui and Yang, Jiaqi},\n  year = {2026},\n  eprint = {2610.41373},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV},\n  url = {https://arxiv.org/abs/2610.41373},\n  note = {Submitted to CVPR 2027}\n}",
     "note": ""
   },
   {
@@ -73,7 +106,7 @@ window.PUBLICATIONS = [
     ],
     "authorsDisplay": "Tianyu Xiong et al.",
     "year": 2026,
-    "venue": "Chinese Journal of Aeronautics",
+    "venue": "Chinese Journal of Aeronautics · CAS Q1",
     "status": "Accepted",
     "category": "robotics",
     "summary": "Accepted for publication in Chinese Journal of Aeronautics.",
@@ -81,7 +114,8 @@ window.PUBLICATIONS = [
     "bibtex": "@article{xiong2026cagelivo,\n  title = {{CAGE-LIVO: Cooperative Air-Ground Gaussian-Enhanced LiDAR-Inertial-Visual Odometry}},\n  author = {Xiong, Tianyu and others},\n  year = {2026},\n  journal = {Chinese Journal of Aeronautics},\n  note = {Accepted; author list abbreviated}\n}",
     "note": "Author list abbreviated. A public paper link is not yet available.",
     "summaryZh": "已被 Chinese Journal of Aeronautics 录用。",
-    "noteZh": "作者名单为简写形式，暂无公开论文链接。"
+    "noteZh": "作者名单为简写形式，暂无公开论文链接。",
+    "venueZh": "Chinese Journal of Aeronautics · 中科院一区"
   },
   {
     "id": "vomarksplat",

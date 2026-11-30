@@ -4,7 +4,7 @@
   const zh = document.documentElement.lang.startsWith('zh');
   const t = (en, cn) => zh ? cn : en;
   const summary = p => zh ? (p.summaryZh || p.summary) : p.summary;
-  const status = p => zh ? ({Accepted:'已录用', Published:'已发表', Preprint:'预印本', 'Submitted to arXiv':'已提交 arXiv'}[p.status] || p.status) : p.status;
+  const status = p => zh ? ({Accepted:'已录用', Published:'已发表', Preprint:'预印本', 'Submitted to CVPR 2027':'已投稿 CVPR 2027', 'Submitted to arXiv':'已提交 arXiv'}[p.status] || p.status) : p.status;
   const venue = p => zh ? (p.venueZh || p.venue) : p.venue;
   const searchAliases = {manuscript:'稿件', reconstruction:'三维重建 重建', robotics:'机器人 协同感知', watermarking:'水印 数字水印', learning:'学习 博弈'};
   const linkLabel = label => zh ? ({Paper:'论文', PDF:'PDF', Code:'代码', Project:'项目主页', Publisher:'出版页面'}[label] || label) : label;
