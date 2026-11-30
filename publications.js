@@ -100,21 +100,33 @@ window.PUBLICATIONS = [
   },
   {
     "id": "cage-livo",
-    "title": "CAGE-LIVO: Cooperative Air-Ground Gaussian-Enhanced LiDAR-Inertial-Visual Odometry",
+    "title": "CAGE-LIVO: Cooperative air-ground Gaussian-enhanced LiDAR-inertial-visual odometry",
     "authors": [
-      "Tianyu Xiong"
+      "Tianyu Xiong",
+      "Suning Ge",
+      "Jiaqi Yang",
+      "Yanning Zhang"
     ],
-    "authorsDisplay": "Tianyu Xiong et al.",
+    "authorsDisplay": null,
     "year": 2026,
     "venue": "Chinese Journal of Aeronautics · CAS Q1",
-    "status": "Accepted",
+    "status": "Published",
     "category": "robotics",
-    "summary": "Accepted for publication in Chinese Journal of Aeronautics.",
-    "links": [],
-    "bibtex": "@article{xiong2026cagelivo,\n  title = {{CAGE-LIVO: Cooperative Air-Ground Gaussian-Enhanced LiDAR-Inertial-Visual Odometry}},\n  author = {Xiong, Tianyu and others},\n  year = {2026},\n  journal = {Chinese Journal of Aeronautics},\n  note = {Accepted; author list abbreviated}\n}",
-    "note": "Author list abbreviated. A public paper link is not yet available.",
-    "summaryZh": "已被 Chinese Journal of Aeronautics 录用。",
-    "noteZh": "作者名单为简写形式，暂无公开论文链接。",
+    "summary": "Published in Chinese Journal of Aeronautics.",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.1016/j.cja.2026.104582"
+      },
+      {
+        "label": "Publisher",
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S1000936126005200"
+      }
+    ],
+    "bibtex": "@article{xiong2026cagelivo,\n  title = {{CAGE-LIVO: Cooperative air-ground Gaussian-enhanced LiDAR-inertial-visual odometry}},\n  author = {Xiong, Tianyu and Ge, Suning and Yang, Jiaqi and Zhang, Yanning},\n  journal = {Chinese Journal of Aeronautics},\n  year = {2026},\n  month = nov,\n  pages = {104582},\n  doi = {10.1016/j.cja.2026.104582},\n  url = {https://doi.org/10.1016/j.cja.2026.104582}\n}",
+    "note": "",
+    "summaryZh": "发表于 Chinese Journal of Aeronautics。",
+    "noteZh": "",
     "venueZh": "Chinese Journal of Aeronautics · 中科院一区"
   },
   {
